@@ -1,22 +1,38 @@
-import { Box, Heading, Text } from "@chakra-ui/react";
+import { Box } from "@chakra-ui/react";
+
+import Navbar from "./components/layout/Navbar";
+import Footer from "./components/layout/Footer";
+
+import Hero from "./pages/Home/Hero";
+import About from "./pages/Home/About/About";
+import Skills from "./pages/Home/Skills/Skills";
+import Projects from "./pages/Home/Projects/Projects";
+
+import Experience from "./components/experience/Experience";
+import Contact from "./components/contact/Contact";
+import BackToTop from "./components/common/BackToTop";
 
 function App() {
   return (
     <Box
+      bg="#030712"
+      color="white"
       minH="100vh"
-      bg="gray.950"
-      display="flex"
-      alignItems="center"
-      justifyContent="center"
-      flexDirection="column"
+      overflowX="hidden"
     >
-      <Heading color="white" mb={4}>
-        Cloud Native Portfolio
-      </Heading>
+      <Navbar />
 
-      <Text color="gray.300">
-        Built with React + TypeScript + Chakra UI 🚀
-      </Text>
+      <main>
+        <Hero />
+        <About />
+        <Skills />
+        <Projects />
+        <Experience />
+        <Contact />
+      </main>
+
+      <Footer />
+      <BackToTop />
     </Box>
   );
 }
