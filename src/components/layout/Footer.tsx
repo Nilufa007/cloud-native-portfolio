@@ -28,12 +28,12 @@ const navLinks = [
 const socialLinks = [
   {
     icon: FiGithub,
-    href: "https://github.com/Nilufa007",
+    href: "https://github.com/mostnilufa",
     label: "GitHub",
   },
   {
     icon: FiLinkedin,
-    href: "https://www.linkedin.com/in/nilufatech/",
+    href: "https://www.linkedin.com/in/mostnilufa",
     label: "LinkedIn",
   },
   {
