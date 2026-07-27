@@ -58,14 +58,14 @@ const contacts = [
   {
     icon: FiGithub,
     title: "GitHub",
-    value: "github.com/Nilufa007",
-    href: "https://github.com/Nilufa007",
+    value: "github.com/mostnilufa",
+    href: "https://github.com/mostnilufa",
   },
   {
     icon: FiLinkedin,
     title: "LinkedIn",
-    value: "linkedin.com/in/nilufatech/",
-    href: "https://www.linkedin.com/in/nilufatech/",
+    value: "linkedin.com/in/mostnilufa",
+    href: "https://www.linkedin.com/in/mostnilufa",
   },
 ];
 
